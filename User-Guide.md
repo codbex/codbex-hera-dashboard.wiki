@@ -15,4 +15,4 @@ Open the `Employees` side menu.
 
 Open the `Salaries` dropdown.
 
--Add _`Employees’`_ Salaries information and salary items (base salary and taxes)
+- Add _`Employees’`_ Salaries information and salary items (base salary and taxes)
