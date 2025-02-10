@@ -1,4 +1,4 @@
-### Configurations
+## Configurations
  
 Open the `Company` side menu.
 
@@ -16,3 +16,25 @@ Open the `Employees` side menu.
 Open the `Salaries` dropdown.
 
 - Add _`Employees’`_ Salaries information and salary items (base salary and taxes)
+
+## Example flow
+
+### Logging in
+* The user logs into the system using their credentials.
+
+### Navigating Dashboard
+* Upon logging in, the user is presented with a dashboard displaying key information depending on their role in the application
+
+### Requesting leave
+* All users can submit and view all their leave requests directly through the dashboard widget.
+* They can also track their paid leave balance from widget in the dashboard.
+* Leave requests can be approved by the employee’s respective manager.
+* Once the leave request is approved, the system automatically updates the employee’s leave balance and generates the deduction
+
+### Working with payrolls
+* Every month, a payroll is generated automatically for each registered employee
+* If the employee has bonus, it can be added manually from the employer as PayrollEntry Item
+* Salaries are paid by ‘Pay salary’ button and ‘Print’ button is for the Payslip of the employee
+
+
+
